@@ -3,7 +3,7 @@
 
 :root {
     --porcelain: #fdfcf9;
-    --emerald-950: #002c22;
+    --emerald-950: #022c22;
     --emerald-900: #064e3b;
     --emerald-700: #047857;
     --gold-light: #f6e6b4;
@@ -27,7 +27,7 @@ body {
     padding: 24px 16px;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
     color: var(--ink);
-    background: #f7f8f6 radial-gradient(circle at background 20% 20%, rgba(212, 175, 55, 0.08), transparent 50%);
+    background: #f8f7f4 radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.08), transparent 50%);
 }
 
 .border-shell {
@@ -60,7 +60,7 @@ body {
     right: -10px;
     top: -10px;
     height: 600px;
-    background: linear-gradient(135deg, var(--emerald-950), var(--emerald-900) 50%, #065f46);
+    background: linear-gradient(135deg, var(--emerald-950), var(--emerald-900) 58%, #065f46);
     border-bottom: 1.5px solid var(--gold-light);
     transform-origin: bottom right;
     transform: rotate(10deg) skewY(40deg);
@@ -68,7 +68,7 @@ body {
     z-index: 2;
 }
 
-.auth-card.active.curved-shape {
+.auth-card.active .curved-shape {
     transform: rotate(0deg) skewY(0deg);
     transition-delay: 0.1s;
 }
@@ -104,7 +104,7 @@ body {
 
 .form-box {
     width: 50%;
-    z-index: 1;
+    z-index: 5;
 }
 
 .form-box .login {
@@ -182,8 +182,8 @@ body {
     transition: top 0.25s ease, font-size 0.25s ease, color 0.25s ease;
 }
 
-.input-box input:focus~label,
-.input-box input:not(::placeholder-shown)~label {
+.input-box input:focus ~ label,
+.input-box input:not(::placeholder-shown) ~ label {
     top: 4px;
     font-size: 11.5px;
     font-weight: 600;
